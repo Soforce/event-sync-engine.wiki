@@ -1,3 +1,7 @@
+## Retry an event with dependent event on it (triggering the too many Queueable (2) exception)
+## Auto-retry event because of the record lock issues
+## Manual-retry
+
 
 ## Receive and process an independent event
 ### Status
@@ -45,6 +49,3 @@ Passed
 Passed
 ### Description
 
-## Retry an event with dependent event on it (triggering the too many Queueable (2) exception)
-## Auto-retry event because of the record lock issues
-## Manual-retry
