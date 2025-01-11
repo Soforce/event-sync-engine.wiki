@@ -1,4 +1,3 @@
-Test Cases for the Event Sync Engine.
 
 ## Receive and process an independent event
 ## Receive and process an master event first, then process the dependent or relyon event second
