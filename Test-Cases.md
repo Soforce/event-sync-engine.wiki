@@ -1,5 +1,9 @@
 
 ## Receive and process an independent event
+### Description
+### Status
+Passed
+
 ## Receive and process an master event first, then process the dependent or relyon event second
 ## Receive the dependent event first, then receive the master event
 ## Receive the duplicate event 
